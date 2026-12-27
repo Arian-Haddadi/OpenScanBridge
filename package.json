@@ -1,0 +1,19 @@
+{
+  "name": "openscanbridge",
+  "version": "0.1.0",
+  "description": "A loopback HTTP bridge for local document scanners",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Arian-Haddadi/OpenScanBridge.git"
+  }
+}
